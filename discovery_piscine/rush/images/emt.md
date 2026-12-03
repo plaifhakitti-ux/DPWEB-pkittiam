@@ -1,0 +1,2 @@
+![รูปภาพ]
+https://scontent.fbkk29-2.fna.fbcdn.net/v/t39.30808-6/475807240_1057525976177265_2313954107240289018_n.jpg?stp=dst-jpg_tt6&cstp=mx678x452&ctp=s678x452&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=MXhHnjgc4NMQ7kNvwElGZFp&_nc_oc=AdrVm9m6j8-Jy7KsruX23FZrO5oU1May65nKdyeSaIqFPjcysF0IzDbTbbvKdPkZlbw&_nc_zt=23&_nc_ht=scontent.fbkk29-2.fna&_nc_gid=7C-CTFPWXqObc3fcXbEWNQ&_nc_ss=7b389&oh=00_AQXuuN_PSRKH_CANJmrCvfHCCPckRlmvBlcNJNtxHBQaHA&oe=6B16AE58
