@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EMT-Basic Knowledge Hub | อาสากู้ชีพร่วมกตัญญู</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- 1. Sticky Navigation Bar (เกณฑ์บังคับข้อ 2) -->
+    <nav class="navbar">
+        <div class="nav-brand">🚑 EMT-Basic Hub</div>
+        <ul class="nav-links">
+            <li><a href="#intro">หน้าหลัก</a></li>
+            <li><a href="#scope">ขอบเขตงาน</a></li>
+            <li><a href="#modules">หมวดหมู่ความรู้</a></li>
+            <!-- แก้จุดที่ 1: เปลี่ยนลิงก์เป็น reference.html -->
+            <li><a href="reference.html" class="nav-quiz-btn">ตารางอ้างอิง (Quick Reference)</a></li>
+        </ul>
+    </nav>
+
+    <!-- 2. Hero Section: หัวข้อ + คำอธิบาย + Hotline + รูปภาพฝั่งขวา -->
+    <header id="intro" class="hero-section">
+        <div class="hero-content">
+            <h1>EMT - Basic</h1>
+            <p class="subtitle"><strong>EMR / EMT คืออะไร?</strong></p>
+            <p class="description">
+                ในระบบบริการการแพทย์ฉุกเฉิน (Emergency Medical Services - EMS) ผู้ปฏิบัติการไม่ได้มีหน้าที่เท่ากันทุกคน แต่ถูกแบ่งออกเป็น ลำดับขั้นตามระดับการฝึกอบรม ความรู้ความสามารถ และขอบเขตการทำหัตถการ 
+                เพื่อให้ผู้ป่วยฉุกเฉินได้รับการดูแลที่ปลอดภัยและเหมาะสมกับความรุนแรงของอาการตั้งแต่จุดเกิดเหตุจนถึงโรงพยาบาล<br><br>
+                <strong>อาสาสมัครฉุกเฉินการแพทย์ / ผู้เผชิญเหตุเบื้องต้น (EMR / FR):</strong> ระดับเริ่มต้นที่เข้าถึงจุดเกิดเหตุได้ไว เน้นการประเมินเบื้องต้น ห้ามเลือด ดามกระดูก ปฐมพยาบาล และช่วยฟื้นคืนชีพขั้นพื้นฐาน (CPR)<br><br>
+                <strong>พนักงานฉุกเฉินการแพทย์ (EMT):</strong> ระดับปฏิบัติการฉุกเฉินพื้นฐาน ที่ทำงานร่วมกับชุดปฏิบัติการหรือรถพยาบาลฉุกเฉิน สามารถดูแลผู้ป่วย ประเมินอาการ และช่วยทำหัตถการพื้นฐานได้ครอบคลุมและเป็นระบบมากขึ้น
+            </p>
+            
+            <!-- แถบ Hotline 1669, 191 -->
+            <div class="hotline-box">
+                <span class="hotline-label">🚨 Hotline ฉุกเฉิน:</span>
+                <a href="tel:1669" class="btn-hotline green">โทร 1669 (เจ็บป่วยฉุกเฉิน)</a>
+                <a href="tel:191" class="btn-hotline blue">โทร 191 (เหตุด่วนเหตุร้าย)</a>
+                <a href="tel:199" class="btn-hotline red">โทร 199 (ไฟไหม้ดับเพลิง)</a>
+            </div>
+        </div>
+
+        <!-- กรอบรูปภาพฝั่งขวา (อย่าลืมนำรูปจริงมาใส่ในโฟลเดอร์ images/) -->
+        <div class="hero-image">
+            <img id="emtTeamImg" src="images/emt-team.jpg" alt="ภาพการปฏิบัติงานกู้ชีพ EMR/EMT"
+                 onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22300%22 height=%22250%22><rect width=%22100%%22 height=%22100%%22 fill=%22%23e2e8f0%22/><text x=%2250%%22 y=%2250%%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 fill=%22%23475569%22 font-family=%22sans-serif%22 font-size=%2216%22>ใส่รูปภาพทีมอาสา (images/emt-team.jpg)</text></svg>'">
+        </div>
+    </header>
+
+    <!-- 3. Section: Scope & Team -->
+    <section id="scope" class="scope-section">
+        <div class="container">
+            <h2>Scope & Team (ขอบเขตการปฏิบัติงานและทีมอาสา)</h2>
+            <div class="scope-grid">
+                <div class="scope-card">
+                    <h3>👨‍⚕️ ระดับ EMR (อาสาสมัครฉุกเฉินการแพทย์)</h3>
+                    <p>เน้นการประเมินสถานการณ์ (Scene Size-up), การช่วยฟื้นคืนชีพ (CPR/AED), การเปิดทางเดินหายใจเบื้องต้น, การห้ามเลือด และการดามเคลื่อนย้ายอย่างปลอดภัย</p>
+                </div>
+                <div class="scope-card">
+                    <h3>🚑 ระดับ EMT-Basic (พนักงานฉุกเฉินการแพทย์)</h3>
+                    <p>ครอบคลุมการดูแลผู้ป่วยบาดเจ็บหลายระบบ, การประเมินสัญญาณชีพ, การทำคลอดฉุกเฉิน, การคัดแยกผู้ป่วยหมู่ รวมถึงความรู้เรื่องสารน้ำและยาในรถพยาบาล (ภายใต้คำสั่งแพทย์)</p>
+                </div>
+                <div class="scope-card">
+                    <h3>🚨 ระดับ AEMT (เจ้าพนักงานฉุกเฉินการแพทย์)</h3>
+                    <p>ครอบคลุมการดูแลผู้ป่วยบาดเจ็บหลายระบบ, การประเมินสัญญาณชีพ, การทำคลอดฉุกเฉิน, การคัดแยกผู้ป่วยหมู่ สามารถดูแลทางเดินหายใจขั้นสูง ให้สารน้ำหรือยาบางรายการตามเกณฑ์/การสั่งการ</p>
+                </div>
+                <div class="scope-card">
+                    <h3>⚕️ ระดับ Paramedic (นักปฏิบัติการฉุกเฉินการแพทย์)</h3>
+                    <p>การทำหัตถการทางการแพทย์ขั้นสูง การให้ยาที่ซับซ้อน และการประเมินอาการวิกฤตเชิงลึกนอกโรงพยาบาล</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Section: ตารางการ์ดความรู้ 8 ช่อง (4x2 Grid) -->
+    <section id="modules" class="modules-section">
+        <div class="container">
+            <h2>หมวดหมู่ความรู้ปฏิบัติการกู้ชีพ</h2>
+            <p class="section-desc">คลิกที่แต่ละหัวข้อเพื่ออ่านสรุปแนวทางปฏิบัติ</p>
+
+            <div class="cards-grid">
+                <!-- แถวที่ 1 -->
+                <div class="module-card" onclick="openModal('scenesizeup')">
+                    <span class="badge">01</span>
+                    <h3>Scene Size-up</h3>
+                    <p>BSI, ความปลอดภัยจุดเกิดเหตุ, ระยะจอดรถ, MOI/NOI และประเมินอุบัติเหตุหมู่</p>
+                </div>
+
+                <div class="module-card" onclick="openModal('survey')">
+                    <span class="badge">02</span>
+                    <h3>Primary Survey</h3>
+                    <p>การประเมินผู้ป่วยขั้นต้น G-R-X-A-B-C-D-E และประคอง C-Spine</p>
+                </div>
+
+                <div class="module-card" onclick="openModal('bls')">
+                    <span class="badge">03</span>
+                    <h3>BLS & Airway</h3>
+                    <p>การช่วยชีวิตขั้นพื้นฐาน CPR, เครื่อง AED และการเปิดทางเดินหายใจ</p>
+                </div>
+
+                <div class="module-card" onclick="openModal('trauma')">
+                    <span class="badge">04</span>
+                    <h3>Trauma & Moving</h3>
+                    <p>การห้ามเลือด แผลไฟไหม้ กระดูกหัก และการยกเคลื่อนย้ายผู้ป่วย</p>
+                </div>
+
+                <!-- แถวที่ 2 -->
+                <div class="module-card" onclick="openModal('env')">
+                    <span class="badge">05</span>
+                    <h3>Env & HAZMAT</h3>
+                    <p>ภาวะฉุกเฉินสิ่งแวดล้อม (Heatstroke/จมน้ำ) วัตถุอันตราย และการคัดแยก</p>
+                </div>
+
+                <div class="module-card" onclick="openModal('obgyne')">
+                    <span class="badge">06</span>
+                    <h3>OB-Gyne (สูติฯ)</h3>
+                    <p>การทำคลอดฉุกเฉินนอกโรงพยาบาล และการประเมินทารก APGAR Score</p>
+                </div>
+
+                <div class="module-card" onclick="openModal('ivmeds')">
+                    <span class="badge">07</span>
+                    <h3>IV & ยาในรถพยาบาล</h3>
+                    <p>หลักการให้สารน้ำทางหลอดเลือดดำ และรายการยาฉุกเฉินพื้นฐาน EMT-B</p>
+                </div>
+
+                <div class="module-card" onclick="openModal('head_bone_spine')">
+                    <span class="badge">07</span>
+                    <h3>Head, Face, Bone, Spine</h3>
+                    <p>การบาดเจ็บศีรษะ ใบหน้า ตา ฟัน กระดูกหัก และกระดูกสันหลัง</p>
+                </div>
+
+                <div class="module-card" onclick="openModal('respiratory')">
+                    <span class="badge">09</span>
+                    <h3>Airway Management</h3>
+                    <p>การดูแลทางเดินหายใจและภาวะฉุกเฉิน</p>
+                </div>
+
+                <div class="module-card" onclick="openModal('cardiovascular')">
+                    <span class="badge">10</span>
+                    <h3>Cardiovascular Emergencies</h3>
+                    <p>ภาวะฉุกเฉินระบบหัวใจและหลอดเลือด</p>
+                </div>
+
+                <div class="module-card" onclick="openModal('neonatal_cpr')">
+                    <span class="badge">11</span>
+                    <h3>Neonatal & Infant CPR</h3>
+                    <p>การช่วยกู้ชีพทารกแรกเกิดและเด็กเล็ก</p>
+                </div>
+
+                <div class="module-card" onclick="openModal('laws_ethics')">
+                    <span class="badge">12</span>
+                    <h3>Laws & Ethics</h3>
+                    <p>กฎหมายและจรรยาบรรณการแพทย์ฉุกเฉิน</p>
+                </div>
+
+                <!-- แก้จุดที่ 2: ช่องที่ 8 ลิงก์ไปหน้าตารางอ้างอิง reference.html -->
+                <div class="module-card quiz-card" tabindex="0" role="button" onclick="window.location.href='reference.html'" onkeypress="if(event.key==='Enter'){window.location.href='reference.html';}">
+                    <span class="badge">⚕</span>
+                    <h3>Quick Reference ➔</h3>
+                    <p>ตารางค่า Vital Signs, AVPU, APGAR, GCS, SAMPLE, OPQRST และ DCAP-BTLS</p>
+                </div>
+            </div> <!-- แก้จุดที่ 3: เพิ่มแท็กปิดของ cards-grid ให้ครบ -->
+        </div>
+    </section>
+
+    <!-- หน้าต่าง Popup แสดงเนื้อหาเมื่อคลิกการ์ด -->
+    <div id="infoModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeModal()">&times;</span>
+            <h2 id="modalTitle">หัวข้อ</h2>
+            <div id="modalBody">รายละเอียดเนื้อหา...</div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>จัดทำโดย นายปลายฟ้า กิตติอัมพานนท์ | 42 Bangkok Discovery Piscine Rush Project</p>
+    </footer>
+
+    <script src="js/main.js" defer></script>
+</body>
+</html>
