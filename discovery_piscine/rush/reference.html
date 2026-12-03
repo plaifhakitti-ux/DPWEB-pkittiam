@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quick Reference | ตารางอ้างอิงปฏิบัติการกู้ชีพ</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Sticky Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-brand">🚑 EMT-Basic Hub</div>
+        <ul class="nav-links">
+            <li><a href="index.html#intro">หน้าหลัก</a></li>
+            <li><a href="index.html#scope">ขอบเขตงาน</a></li>
+            <li><a href="index.html#modules">หมวดหมู่ความรู้</a></li>
+            <li><a href="reference.html" class="nav-quiz-btn">ตารางอ้างอิง (Cheat Sheet)</a></li>
+        </ul>
+    </nav>
+
+    <div class="container" style="padding: 40px 20px;">
+        <h1 style="text-align: center; color: #0f172a; margin-bottom: 10px;">📋 ตารางอ้างอิงปฏิบัติการกู้ชีพ (EMR/EMT Reference)</h1>
+        <p style="text-align: center; color: #64748b; margin-bottom: 25px;">เลือกกดดูตามหมวดหมู่ หรือแสดงทั้งหมดเพื่อทบทวนค่ามาตรฐานหน้างาน</p>
+
+        <!-- ปุ่ม Filter JavaScript -->
+        <div class="filter-bar">
+            <button class="filter-btn active" onclick="filterTable('all', this)">ทั้งหมด (All)</button>
+            <button class="filter-btn" onclick="filterTable('vitals', this)">1. Vital Signs</button>
+            <button class="filter-btn" onclick="filterTable('neuro', this)">2. AVPU & GCS</button>
+            <button class="filter-btn" onclick="filterTable('apgar', this)">3. APGAR Score</button>
+            <button class="filter-btn" onclick="filterTable('history', this)">4. SAMPLE & OPQRST</button>
+            <button class="filter-btn" onclick="filterTable('trauma', this)">5. DCAP-BTLS</button>
+        </div>
+
+        <!-- 1. ตาราง Vital Signs -->
+        <div class="ref-section" data-category="vitals">
+            <h2>1. ค่าสัญญาณชีพปกติ (Normal Vital Signs)</h2>
+            <div class="table-responsive">
+                <table class="ref-table">
+                    <thead>
+                        <tr>
+                            <th>ช่วงวัย (Age Group)</th>
+                            <th>BP (ความดันโลหิต mmHg)</th>
+                            <th>PR (ชีพจร ครั้ง/นาที)</th>
+                            <th>RR (หายใจ ครั้ง/นาที)</th>
+                            <th>SpO₂ / DTX / Temp</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>ทารกแรกเกิด - 1 ปี (Infant)</strong></td>
+                            <td>70 - 100 / 50 - 65</td>
+                            <td>100 - 160</td>
+                            <td>30 - 60</td>
+                            <td rowspan="4" style="background: #f8fafc; vertical-align: middle;">
+                                <strong>SpO₂:</strong> 95% - 100%<br>
+                                <small>(COPD: 88% - 92%)</small><br><br>
+                                <strong>DTX (น้ำตาล):</strong> 70 - 110 mg%<br>
+                                <small>(&lt; 70 = Hypoglycemia)</small><br><br>
+                                <strong>Temp (อุณหภูมิ):</strong> 36.5 - 37.5 °C
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><strong>เด็กเล็ก 1 - 5 ปี (Toddler/Preschool)</strong></td>
+                            <td>80 - 110 / 50 - 75</td>
+                            <td>80 - 140</td>
+                            <td>20 - 30</td>
+                        </tr>
+                        <tr>
+                            <td><strong>เด็กโต 6 - 12 ปี (School Age)</strong></td>
+                            <td>90 - 120 / 60 - 80</td>
+                            <td>70 - 120</td>
+                            <td>18 - 25</td>
+                        </tr>
+                        <tr>
+                            <td><strong>ผู้ใหญ่ (Adult &gt; 12 ปี)</strong></td>
+                            <td>90 - 120 / 60 - 80<br><small>(วิกฤต: &lt;90/60 หรือ &gt;180/120)</small></td>
+                            <td>60 - 100</td>
+                            <td>12 - 20</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- 2. ตาราง AVPU และ GCS -->
+        <div class="ref-section" data-category="neuro">
+            <h2>2. การประเมินระดับความรู้สึกตัว (AVPU & Glasgow Coma Scale)</h2>
+            <div class="two-col-tables">
+                <div class="table-responsive">
+                    <table class="ref-table">
+                        <thead>
+                            <tr><th colspan="2">AVPU Scale (ประเมินด่วน)</th></tr>
+                            <tr><th>ระดับ</th><th>ความหมาย</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td><strong>A</strong> (Alert)</td><td>รู้สึกตัวดี ลืมตา พูดคุยรู้เรื่อง</td></tr>
+                            <tr><td><strong>V</strong> (Voice)</td><td>ตอบสนองเมื่อเรียกเสียงดัง</td></tr>
+                            <tr><td><strong>P</strong> (Pain)</td><td>ตอบสนองเมื่อกระตุ้นความเจ็บปวด</td></tr>
+                            <tr><td><strong>U</strong> (Unresponsive)</td><td>ไม่ตอบสนองต่อสิ่งเร้าใดๆ (หมดสติ)</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="table-responsive">
+                    <table class="ref-table">
+                        <thead>
+                            <tr><th colspan="3">Glasgow Coma Scale (GCS: เต็ม 15 / ต่ำสุด 3)</th></tr>
+                            <tr><th>การลืมตา (E: 4)</th><th>การพูด (V: 5)</th><th>การเคลื่อนไหว (M: 6)</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>4: ลืมตาเอง</td><td>5: พูดคุยรู้เรื่อง</td><td>6: ทำตามคำสั่งได้</td></tr>
+                            <tr><td>3: ลืมตาเมื่อเรียก</td><td>4: พูดสับสน</td><td>5: ทราบตำแหน่งเจ็บ (ปัดมือ)</td></tr>
+                            <tr><td>2: ลืมตาเมื่อเจ็บ</td><td>3: พูดเป็นคำๆ ไม่ปะติดปะต่อ</td><td>4: ชักแขนขาหนีความเจ็บ</td></tr>
+                            <tr><td>1: ไม่ลืมตาเลย</td><td>2: ส่งเสียงครางไม่เป็นคำ</td><td>3: แขนงอเกร็งผิดปกติ (Decorticate)</td></tr>
+                            <tr><td>-</td><td>1: ไม่ออกเสียงเลย</td><td>2: แขนเหยียดเกร็งผิดปกติ (Decerebrate)</td></tr>
+                            <tr><td>-</td><td>-</td><td>1: ไม่เคลื่อนไหวเลย</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+        <!-- 3. ตาราง APGAR Score -->
+        <div class="ref-section" data-category="apgar">
+            <h2>3. การประเมินทารกแรกเกิด (APGAR Score — ประเมินที่ 1 และ 5 นาที)</h2>
+            <div class="table-responsive">
+                <table class="ref-table">
+                    <thead>
+                        <tr>
+                            <th>หัวข้อประเมิน</th>
+                            <th>0 คะแนน</th>
+                            <th>1 คะแนน</th>
+                            <th>2 คะแนน</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td><strong>A - Appearance</strong> (สีผิว)</td><td>เขียวคล้ำหรือซีดทั้งตัว</td><td>ลำตัวชมพู แขนขาเขียว</td><td>ชมพูทั้งตัว</td></tr>
+                        <tr><td><strong>P - Pulse</strong> (ชีพจร)</td><td>ไม่มีชีพจร</td><td>ช้ากว่า 100 ครั้ง/นาที</td><td>มากกว่า 100 ครั้ง/นาที</td></tr>
+                        <tr><td><strong>G - Grimace</strong> (ปฏิกิริยาตอบสนอง)</td><td>ไม่ตอบสนอง</td><td>แสยะหน้า/เบ้หน้า</td><td>ไอ จาม ร้องไห้เสียงดัง</td></tr>
+                        <tr><td><strong>A - Activity</strong> (ความตึงตัวกล้ามเนื้อ)</td><td>ตัวอ่อนปวกเปียก</td><td>แขนขางอเล็กน้อย</td><td>ขยับแขนขาแข็งแรง</td></tr>
+                        <tr><td><strong>R - Respiration</strong> (การหายใจ)</td><td>ไม่หายใจ</td><td>หายใจช้า ไม่สม่ำเสมอ</td><td>หายใจดี ร้องเสียงดัง</td></tr>
+                    </tbody>
+                </table>
+                <p style="margin-top: 8px; font-size: 0.9rem; color: #475569;"><strong>การแปลผล:</strong> 7-10 คะแนน = ปกติ | 4-6 คะแนน = ขาดออกซิเจนปานกลาง | 0-3 คะแนน = วิกฤต ต้องกู้ชีพทารกทันที</p>
+            </div>
+        </div>
+
+        <!-- 4. ตาราง SAMPLE และ OPQRST -->
+        <div class="ref-section" data-category="history">
+            <h2>4. การซักประวัติผู้ป่วย (SAMPLE & OPQRST)</h2>
+            <div class="two-col-tables">
+                <div class="table-responsive">
+                    <table class="ref-table">
+                        <thead><tr><th colspan="2">SAMPLE (ซักประวัติทั่วไป)</th></tr></thead>
+                        <tbody>
+                            <tr><td><strong>S</strong> - Signs/Symptoms</td><td>อาการและอาการแสดงสำคัญที่มา</td></tr>
+                            <tr><td><strong>A</strong> - Allergies</td><td>ประวัติการแพ้ยา แพ้อาหาร แพ้สารเคมี</td></tr>
+                            <tr><td><strong>M</strong> - Medications</td><td>ยาที่ใช้ประจำ ยาสมุนไพร ยาลูกกลอน</td></tr>
+                            <tr><td><strong>P</strong> - Past Medical History</td><td>โรคประจำตัว ประวัติการผ่าตัด/นอน รพ.</td></tr>
+                            <tr><td><strong>L</strong> - Last Oral Intake</td><td>มื้ออาหารหรือน้ำดื่มครั้งสุดท้ายเมื่อไหร่</td></tr>
+                            <tr><td><strong>E</strong> - Events Leading Up</td><td>เหตุการณ์ก่อนเกิดอาการ (กำลังทำอะไรอยู่)</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="table-responsive">
+                    <table class="ref-table">
+                        <thead><tr><th colspan="2">OPQRST (ประเมินอาการปวด/แน่นหน้าอก)</th></tr></thead>
+                        <tbody>
+                            <tr><td><strong>O</strong> - Onset</td><td>เริ่มมีอาการตั้งแต่เมื่อไหร่ เกิดขึ้นทันทีหรือค่อยๆ เป็น</td></tr>
+                            <tr><td><strong>P</strong> - Provocation/Palliation</td><td>อะไรทำให้อาการแย่ลง หรือดีขึ้น (เช่น นั่งพัก/ขยับตัว)</td></tr>
+                            <tr><td><strong>Q</strong> - Quality</td><td>ลักษณะอาการเป็นอย่างไร (บีบรัด แสบ เสียด แทง)</td></tr>
+                            <tr><td><strong>R</strong> - Region/Radiation</td><td>ปวดตรงไหน และปวดร้าวไปที่อื่นไหม (กราม ไหล่ หลัง)</td></tr>
+                            <tr><td><strong>S</strong> - Severity</td><td>ระดับความรุนแรง (Pain Score 0 - 10 คะแนน)</td></tr>
+                            <tr><td><strong>T</strong> - Time</td><td>เป็นมานานแค่ไหนแล้ว อาการคงที่หรือรุนแรงขึ้น</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+        <!-- 5. ตาราง DCAP-BTLS -->
+        <div class="ref-section" data-category="trauma">
+            <h2>5. การตรวจร่างกายผู้ป่วยบาดเจ็บ (DCAP-BTLS)</h2>
+            <div class="table-responsive">
+                <table class="ref-table">
+                    <thead>
+                        <tr>
+                            <th>ตัวย่อ</th>
+                            <th>คำเต็มภาษาอังกฤษ</th>
+                            <th>สิ่งที่ต้องตรวจหาตั้งแต่ศีรษะจรดเท้า (Head-to-Toe)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td><strong>D</strong></td><td>Deformities</td><td>การผิดรูป บิดเบี้ยว สั้นยาวไม่เท่ากัน (เช่น กระดูกหัก ข้อเคลื่อน)</td></tr>
+                        <tr><td><strong>C</strong></td><td>Contusions</td><td>รอยฟกช้ำ จ้ำเลือดใต้ผิวหนัง</td></tr>
+                        <tr><td><strong>A</strong></td><td>Abrasions</td><td>แผลถลอก ผิวหนังครูด</td></tr>
+                        <tr><td><strong>P</strong></td><td>Punctures / Penetrations</td><td>แผลถูกแทง แผลถูกยิง หรือมีวัตถุเสียบคา</td></tr>
+                        <tr><td><strong>B</strong></td><td>Burns</td><td>แผลไฟไหม้ น้ำร้อนลวก สารเคมี หรือไฟฟ้าช็อต</td></tr>
+                        <tr><td><strong>T</strong></td><td>Tenderness</td><td>อาการกดเจ็บ (สังเกตสีหน้าผู้ป่วยขณะคลำตรวจ)</td></tr>
+                        <tr><td><strong>L</strong></td><td>Lacerations</td><td>แผลฉีกขาด ขอบแผลกะรุ่งกะริ่ง</td></tr>
+                        <tr><td><strong>S</strong></td><td>Swelling</td><td>อาการบวมนูน บวมตึง</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>จัดทำโดย นายปลายฟ้า กิตติอัมพานนท์ | 42 Bangkok Discovery Piscine Rush Project</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
